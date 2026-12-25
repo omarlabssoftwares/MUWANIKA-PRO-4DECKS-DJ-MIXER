@@ -4,9 +4,6 @@
 
 Turn your phone into a real DJ rig. Muwanika Pro gives you dual-deck mixing, beat-synced effects, scratch patterns, and a full audio editor — built for live performance and quick production on the go.
 
-[![Download APK](https://github.com/omarlabssoftwares/MUWANIKA-PRO-4DECKS-DJ-MIXER/releases/tag/Muwanika_pro.v1.1.0)](../../releases/latest)
-
-## Screenshots
 
 <!-- Add screenshots here, e.g.: -->
 <!-- <p align="center"> -->
