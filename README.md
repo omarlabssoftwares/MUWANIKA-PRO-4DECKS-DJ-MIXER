@@ -18,7 +18,7 @@ Turn your phone into a real DJ rig. Muwanika Pro gives you dual-deck mixing, bea
 ## Download
 
 - **Latest release (APK):** see the [Releases](../../releases) page
-- **Uptodown:** _add your Uptodown listing link here_
+- **Uptodown:** _link cooming soon
 
 ## Features
 
